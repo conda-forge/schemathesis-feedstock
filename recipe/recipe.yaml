@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: schemathesis
-  version: "4.36.1"
+  version: "4.36.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/schemathesis-${{ version }}.tar.gz
-  sha256: fffba623cf754cbf05be0b41803155a9044856675c1ed60164950bd47a088bc1
+  sha256: c357f58960ae2d5c30ff388e37f7fefd83857c9dce69c0750e3f55306c34c895
 
 build:
   number: 0
