@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: schemathesis
-  version: "4.36.4"
+  version: "4.36.5"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/schemathesis-${{ version }}.tar.gz
-  sha256: ebebc30ae5c51868ecbd2ceaa36e620543722732316629d7e065c8fc67101624
+  sha256: bf2eb28ca71c031d2f2ccca7bde4c62e51281b1a916a89491924c547d23f2875
 
 build:
   number: 0
@@ -33,7 +33,7 @@ requirements:
     - harfile >=0.6.0,<1.0
     - hypothesis >=6.130.12,<7
     - hypothesis-graphql >=0.13.6,<1
-    - jsonschema-rs >=0.66.0,<0.67.0
+    - jsonschema-rs >=0.67.0,<0.68.0
     - pyrate-limiter >=4.0,<5.0
     - pytest >=8.4,<10
     - pyyaml >=5.1,<7.0
